@@ -1,0 +1,61 @@
+/* Approval dashboard. Phone first, plain, high contrast. */
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font: 16px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; color: #1a1830; background: #f4f3f8; }
+.bar { position: sticky; top: 0; z-index: 5; background: #0e0a1f; color: #fff; padding: 10px 14px 10px; }
+.bar-in { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.bar h1 { margin: 0; font-size: 18px; font-weight: 700; }
+.bar-btns { display: flex; gap: 8px; }
+.bar button { min-height: 40px; padding: 0 14px; border: 1px solid #5a5478; background: #1d1838; color: #fff; border-radius: 6px; font: inherit; font-size: 14px; font-weight: 600; }
+.cfg { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { font-size: 12px; padding: 3px 8px; border-radius: 99px; background: #2a2445; color: #cfc9e6; }
+.chip.on { background: #14532d; color: #d8f5e2; }
+.chip.off { background: #5b1a2b; color: #ffd9e1; }
+.filters { margin-top: 8px; display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; }
+.filters button { flex: 0 0 auto; min-height: 36px; padding: 0 12px; border-radius: 6px; border: 1px solid #5a5478; background: transparent; color: #cfc9e6; font: inherit; font-size: 13px; font-weight: 600; }
+.filters button.on { background: #fff; color: #0e0a1f; border-color: #fff; }
+main { padding: 12px 12px 80px; max-width: 880px; margin: 0 auto; }
+.empty { color: #5b5670; padding: 24px 4px; }
+.card { background: #fff; border: 1px solid #ddd8ea; border-radius: 8px; padding: 14px; margin-bottom: 12px; }
+.card h2 { margin: 0; font-size: 19px; line-height: 1.2; }
+.row1 { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.tag { font-size: 12px; font-weight: 700; padding: 3px 8px; border-radius: 4px; background: #ece9f5; color: #2a2540; }
+.tag.s-card_held, .tag.s-scripts_ready { background: #fff1c2; color: #5a4300; }
+.tag.s-approved_charged, .tag.s-confirmed_charged { background: #c9f0d6; color: #0b4a23; }
+.tag.s-declined, .tag.s-expired { background: #ffd9e1; color: #6b0f27; }
+.tag.s-scripts_requested, .tag.s-scripts_sent { background: #dbe7ff; color: #11306b; }
+.tag.hold-held { background: #fff1c2; color: #5a4300; }
+.tag.hold-captured { background: #c9f0d6; color: #0b4a23; }
+.tag.hold-expired, .tag.hold-released { background: #ffd9e1; color: #6b0f27; }
+.when { font-size: 12px; color: #5b5670; white-space: nowrap; padding-top: 3px; }
+dl.f { margin: 12px 0 0; display: grid; grid-template-columns: 110px 1fr; gap: 6px 10px; font-size: 14px; }
+dl.f dt { color: #5b5670; }
+dl.f dd { margin: 0; overflow-wrap: anywhere; }
+dl.f a { color: #7a1250; }
+.amt { font-weight: 700; }
+.attn { margin-top: 10px; padding: 8px 10px; border-radius: 6px; background: #ffe9d6; color: #5c2a00; font-size: 14px; font-weight: 600; }
+.acts { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px; }
+.acts button, .mini button { min-height: 44px; padding: 0 14px; border-radius: 6px; border: 2px solid #0e0a1f; background: #fff; color: #0e0a1f; font: inherit; font-size: 15px; font-weight: 700; }
+.acts button.go { background: #0e0a1f; color: #fff; }
+.acts button.bad { border-color: #8a1b45; color: #8a1b45; }
+.acts button[disabled] { opacity: 0.4; }
+.why { width: 100%; font-size: 12px; color: #5b5670; margin: -2px 0 0; }
+.confirm { margin-top: 14px; padding: 10px; border: 2px solid #0e0a1f; border-radius: 8px; background: #faf9fd; }
+.confirm p { margin: 0 0 10px; font-weight: 600; }
+.confirm .acts { margin-top: 0; }
+.mail { margin-top: 12px; padding: 10px; border: 1px solid #ddd8ea; border-radius: 8px; background: #faf9fd; font-size: 14px; }
+.mail summary { cursor: pointer; font-weight: 700; min-height: 32px; }
+.mail pre { white-space: pre-wrap; overflow-wrap: anywhere; font: 13px/1.45 ui-monospace, Menlo, monospace; margin: 8px 0; background: #fff; border: 1px solid #ddd8ea; border-radius: 6px; padding: 10px; }
+.mini { display: flex; flex-wrap: wrap; gap: 8px; }
+.mini button { min-height: 38px; font-size: 14px; }
+.toast { position: fixed; left: 12px; right: 12px; bottom: 14px; max-width: 640px; margin: 0 auto; background: #0e0a1f; color: #fff; padding: 12px 14px; border-radius: 8px; font-weight: 600; z-index: 20; }
+.toast.err { background: #8a1b45; }
+@media (min-width: 640px) { dl.f { grid-template-columns: 150px 1fr; } }
+
+/* v4: call step and hold countdown */
+.tag.s-call_pending { background: #e6dcff; color: #3a1d7a; }
+.tag.s-call_done { background: #d3f1f4; color: #0b4650; }
+.tag.left { background: #ece9f5; color: #2a2540; }
+.tag.left.warn { background: #b3123f; color: #fff; }
+.card.urgent { border: 2px solid #b3123f; }

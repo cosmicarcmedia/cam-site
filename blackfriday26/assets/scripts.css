@@ -1,0 +1,27 @@
+/* Sample scripts page and confirm messages. Sits on top of style.css. */
+body.sp { padding-bottom: 0; }
+.sp-head { padding: clamp(40px, 8vw, 88px) 0; }
+.sp-head h1 { font-size: clamp(2.2rem, 7vw, 4rem); line-height: 1.02; font-weight: 800; letter-spacing: -0.04em; color: #fff; max-width: 18ch; }
+.sp-head .lede { margin-top: 20px; max-width: 54ch; font-size: clamp(1.05rem, 2.2vw, 1.25rem); line-height: 1.45; color: var(--on-dark); }
+.sp-body { padding: 0; }
+.sp-scripts { padding-top: 48px; padding-bottom: 32px; }
+.sp-scripts > * { max-width: 760px; }
+.sp-scripts h2 { margin-top: 44px; padding-top: 28px; border-top: 1px solid var(--line); font-size: clamp(1.4rem, 4vw, 1.9rem); line-height: 1.12; font-weight: 800; }
+.sp-scripts h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+.sp-scripts h3 { margin-top: 22px; font-size: 1.05rem; font-weight: 800; }
+.sp-scripts p { margin-top: 14px; font-size: 1.12rem; line-height: 1.6; max-width: 60ch; }
+.sp-scripts ul { margin: 14px 0 0 1.2em; }
+.sp-scripts li { margin-top: 6px; font-size: 1.1rem; line-height: 1.5; }
+.sp-end { background: var(--mist); padding: clamp(40px, 7vw, 72px) 0; }
+.sp-confirm { max-width: 560px; }
+.sp-confirm h2 { font-size: clamp(1.8rem, 5vw, 2.6rem); line-height: 1.05; font-weight: 800; }
+.sp-amt { margin-top: 16px; font-size: 1.1rem; }
+.sp-amt strong { font-size: 1.9rem; letter-spacing: -0.03em; color: var(--ink); margin-right: 6px; }
+.sp-line { margin-top: 8px; font-weight: 700; color: var(--ink); }
+.sp-confirm form { margin-top: 22px; }
+.sp-confirm .btn[disabled] { opacity: 0.45; cursor: not-allowed; }
+.sp-confirm .fine { margin-top: 14px; font-size: 14px; color: var(--muted); }
+.sp-preview { margin-top: 14px; font-weight: 600; color: #8a1b45; }
+.sp-msg { padding: clamp(48px, 9vw, 110px) 0; }
+.sp-msg h1 { font-size: clamp(2rem, 6vw, 3.2rem); line-height: 1.05; font-weight: 800; letter-spacing: -0.04em; }
+.sp-msg p { margin-top: 16px; max-width: 54ch; font-size: 1.1rem; }

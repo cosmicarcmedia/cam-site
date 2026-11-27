@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your spot is reserved | Cosmic Arc Media</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0e0a1f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<style>body{padding-bottom:0}</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a href="https://cosmicarcmedia.com/">Cosmic Arc Media</a>
+    <span>San Angelo, TX</span>
+  </div>
+</header>
+<main>
+<section class="thanks dark">
+  <div class="wrap">
+    <h1>Your spot is reserved.</h1>
+    <p class="lede">Your card is on file. Nothing has been charged.</p>
+
+    <div class="call" id="call-with" hidden>
+      <h2>Next, book your 15-minute call.</h2>
+      <p>It's a quick brainstorm so Landon can hear the person who will be on camera and what they could talk about. No pitch. Your card is charged only after the call and his approval.</p>
+      <a class="btn" id="call-btn" href="#" rel="noopener">Book your 15-minute call</a>
+    </div>
+    <div class="call" id="call-without" hidden>
+      <h2>Landon will reach out within a day.</h2>
+      <p>He'll set up a 15-minute call with you. It's a quick brainstorm so he can hear the person who will be on camera and what they could talk about. No pitch. Your card is charged only after the call and his approval.</p>
+    </div>
+    <noscript><div class="call"><h2>Landon will reach out within a day.</h2><p>He'll set up a 15-minute call with you. Your card is charged only after the call and his approval.</p></div></noscript>
+
+    <ol class="next">
+      <li>The 15-minute call comes first. Nothing is charged until it's done.</li>
+      <li>After the call, if Landon approves you, your card is charged and you get an email with the link to book your shoot. If it's not a fit, the hold is released and you pay nothing.</li>
+      <li>He may send 4 sample scripts first. Confirming from that page charges the card and takes you to the calendar.</li>
+      <li>We write 12 scripts for your business. You approve every one. Nothing gets shot until you do.</li>
+      <li>The shoot takes about an hour, and you get your 12 finished reels within an hour of the session ending, barring any major technical difficulties.</li>
+      <li>On Reels + Posting, we post 3 times a week for 4 weeks after you connect your accounts.</li>
+    </ol>
+    <p class="fine">The hold on your card lasts 7 days, so the call and the approval both happen inside that window. Reserved more than one session? Redeem one every 4 weeks or sooner. Every session must be redeemed by Dec 31, 2027. Questions: <a href="mailto:landon@cosmicarcmedia.com">landon@cosmicarcmedia.com</a> or 325.812.4052.</p>
+  </div>
+</section>
+<script>
+(function () {
+  var withUrl = document.getElementById("call-with"), without = document.getElementById("call-without");
+  function show(url) {
+    if (typeof url === "string" && /^https:\/\/[^\s"'<>]+$/.test(url)) { document.getElementById("call-btn").href = url; withUrl.hidden = false; }
+    else without.hidden = false;
+  }
+  try {
+    fetch((/(^|\.)cosmicarcmedia\.com$/.test(location.hostname) ? "https://cam-black-friday.pages.dev/" : "") + "api/state", { cache: "no-store" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (j) { show(j && j.call_url); })
+      .catch(function () { show(null); });
+  } catch (e) { show(null); }
+})();
+</script>
+</main>
+<footer>
+  <div class="wrap">
+    <b>Cosmic Arc Media</b>
+    <span>12 East Twohig Ave, Ste 200-L, San Angelo, TX 76903</span>
+  </div>
+</footer>
+</body>
+</html>
