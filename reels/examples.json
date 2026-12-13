@@ -8,6 +8,12 @@
       "preview": "assets/examples/p-cam-national.mp4"
     },
     {
+      "file": "assets/examples/rwm-push-instead-of-tip.mp4",
+      "poster": "assets/examples/t-rwm-push-instead-of-tip.jpg",
+      "label": "Trash hauler",
+      "client": "rural-waste-management"
+    },
+    {
       "file": "assets/examples/ss-ew-firefighter.mp4",
       "poster": "assets/examples/t-ss-ew-firefighter.jpg",
       "label": "Realtor",
