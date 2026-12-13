@@ -1,0 +1,67 @@
+{
+  "examples": [
+    {
+      "file": "assets/examples/cam-national.mp4",
+      "poster": "assets/examples/t-cam-national.jpg",
+      "label": "Cosmic Arc Media",
+      "client": "cosmic-arc-media",
+      "preview": "assets/examples/p-cam-national.mp4"
+    },
+    {
+      "file": "assets/examples/ss-ew-firefighter.mp4",
+      "poster": "assets/examples/t-ss-ew-firefighter.jpg",
+      "label": "Realtor",
+      "client": "ethan-west",
+      "preview": "assets/hero/h-ss-ew-firefighter.mp4"
+    },
+    {
+      "file": "assets/examples/ss-txs-2.mp4",
+      "poster": "assets/examples/t-ss-txs-2.jpg",
+      "label": "Insurance agency",
+      "client": "texas-select-insurance",
+      "preview": "assets/hero/h-ss-txs-2.mp4"
+    },
+    {
+      "file": "assets/examples/cam-two-hooks.mp4",
+      "poster": "assets/examples/t-cam-two-hooks.jpg",
+      "label": "Cosmic Arc Media",
+      "client": "cosmic-arc-media",
+      "preview": "assets/examples/p-cam-two-hooks.mp4"
+    },
+    {
+      "file": "assets/examples/ss-ew-two-houses.mp4",
+      "poster": "assets/examples/t-ss-ew-two-houses.jpg",
+      "label": "Realtor",
+      "client": "ethan-west",
+      "preview": "assets/hero/h-ss-ew-two-houses.mp4"
+    },
+    {
+      "file": "assets/examples/ss-txs-1.mp4",
+      "poster": "assets/examples/t-ss-txs-1.jpg",
+      "label": "Insurance agency",
+      "client": "texas-select-insurance",
+      "preview": "assets/examples/p-ss-txs-1.mp4"
+    },
+    {
+      "file": "assets/examples/cam-three-a-week.mp4",
+      "poster": "assets/examples/t-cam-three-a-week.jpg",
+      "label": "Cosmic Arc Media",
+      "client": "cosmic-arc-media",
+      "preview": "assets/examples/p-cam-three-a-week.mp4"
+    },
+    {
+      "file": "assets/examples/ss-ew-quick-quiz.mp4",
+      "poster": "assets/examples/t-ss-ew-quick-quiz.jpg",
+      "label": "Realtor",
+      "client": "ethan-west",
+      "preview": "assets/examples/p-ss-ew-quick-quiz.mp4"
+    },
+    {
+      "file": "assets/examples/ss-txs-3.mp4",
+      "poster": "assets/examples/t-ss-txs-3.jpg",
+      "label": "Insurance agency",
+      "client": "texas-select-insurance",
+      "preview": "assets/examples/p-ss-txs-3.mp4"
+    }
+  ]
+}
